@@ -1,0 +1,65 @@
+[
+  {
+    "memberId": "m01",
+    "date": "2026-12-07",
+    "start": "09:00",
+    "end": "10:30",
+    "itemId": "01-01",
+    "content": "計画確認",
+    "place": "会議室 A"
+  },
+  {
+    "memberId": "m01",
+    "date": "2026-12-07",
+    "start": "13:30",
+    "end": "15:00",
+    "itemId": "02-03",
+    "content": "報告準備",
+    "place": "作業室"
+  },
+  {
+    "memberId": "m02",
+    "date": "2026-12-07",
+    "start": "10:00",
+    "end": "12:00",
+    "itemId": "01-02",
+    "content": "作業準備",
+    "place": "作業室"
+  },
+  {
+    "memberId": "m03",
+    "date": "2026-12-07",
+    "start": "14:00",
+    "end": "15:30",
+    "itemId": "02-02",
+    "content": "資料整理",
+    "place": "会議室 B"
+  },
+  {
+    "memberId": "m01",
+    "date": "2026-12-09",
+    "start": "10:00",
+    "end": "11:00",
+    "itemId": "02-03",
+    "content": "打ち合わせ",
+    "place": "会議室 A"
+  },
+  {
+    "memberId": "m02",
+    "date": "2026-12-10",
+    "start": "09:30",
+    "end": "11:30",
+    "itemId": "01-02",
+    "content": "進行確認",
+    "place": "作業室"
+  },
+  {
+    "memberId": "m03",
+    "date": "2026-12-11",
+    "start": "13:00",
+    "end": "16:00",
+    "itemId": "01-03",
+    "content": "状況整理",
+    "place": "作業室"
+  }
+]
