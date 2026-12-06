@@ -1,0 +1,10 @@
+# MSDG 0.1 — 公開サンプル
+独立入口: /ST-SandAl.github.io/msdg/ 。既存ポータルとはリンクしない。
+- index.html: 画面・CSS・表示ロジック（静的）。
+- data/projects.json: 2桁の文字列ID、name。
+- data/items.json: 01-02形式の文字列ID、name、memberId、progress (0–100)、due (YYYY-MM-DD)。状態は進捗から自動算出。全体は単純平均、表示は小数1桁まで。次の締切は未完了の最も近い将来・当日、なければ直近の超過。超過件数も表示。
+- data/members.json: id、name。
+- data/schedule.json: memberId、date、start、end、itemId、content、place。JST、同日内、開始＜終了、項目に紐付かない場合は itemId を空文字に。
+JSONのみ交換して更新可能。IDは文字列、ゼロを保持すること。週は月曜始まり、週表は開始時刻の行に予定を配置し終了時刻を記載。サンプル日は2026-12-07。
+ローカル確認: リポジトリルートで python -m http.server 8000 を実行し /msdg/ を開く。file:// では fetch が制限される場合がある。
+重要: このGitHub Pagesは公開。noindexはアクセス制限ではない。実際の研究情報・個人の勤務予定を登録しないこと。実運用には所属機関が許可したアクセス制限付き環境が必要。ノート・ログイン・サーバー処理は実装しない。
