@@ -1,0 +1,57 @@
+[
+  {
+    "id": "M-001",
+    "type": "method",
+    "projectId": "",
+    "title": "メソッドの登録・改訂管理（サンプル）",
+    "description": "文書番号、版、確認者、旧版の管理方法の例。実験操作は含みません。",
+    "version": "1.0",
+    "updated": "2026-12-07",
+    "file": "documents/method-revision.md",
+    "format": "MD"
+  },
+  {
+    "id": "T-001",
+    "type": "template",
+    "projectId": "",
+    "title": "実験メソッド書式（空欄）",
+    "description": "目的、適用範囲、安全確認、手順、改訂履歴などを記載するひな形。",
+    "version": "1.0",
+    "updated": "2026-12-07",
+    "file": "documents/method-template.md",
+    "format": "MD"
+  },
+  {
+    "id": "T-002",
+    "type": "template",
+    "projectId": "",
+    "title": "研究進捗報告テンプレート",
+    "description": "項目番号、進捗、課題、次回予定を整理する空欄書式。",
+    "version": "1.0",
+    "updated": "2026-12-07",
+    "file": "documents/progress-template.md",
+    "format": "MD"
+  },
+  {
+    "id": "T-003",
+    "type": "template",
+    "projectId": "",
+    "title": "勤務予定表テンプレート",
+    "description": "日付、開始・終了時刻、項目番号などの空欄CSV。",
+    "version": "1.0",
+    "updated": "2026-12-07",
+    "file": "documents/schedule-template.csv",
+    "format": "CSV"
+  },
+  {
+    "id": "T-004",
+    "type": "template",
+    "projectId": "02",
+    "title": "プロジェクト別報告書（サンプル02）",
+    "description": "プロジェクト別の資料を配布する例。",
+    "version": "1.0",
+    "updated": "2026-12-07",
+    "file": "documents/project-02-template.md",
+    "format": "MD"
+  }
+]
