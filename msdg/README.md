@@ -1,4 +1,4 @@
-# MSDG 1.0 — 公開サンプル
+# MSDG 1.1 — 公開サンプル
 独立入口: /ST-SandAl.github.io/msdg/ 。既存ポータルとはリンクしない。
 - index.html: 画面・CSS・表示ロジック（静的）。
 - data/projects.json: 2桁の文字列ID、name、category（basic / genome / microbe）。分類は番号と独立。
@@ -24,3 +24,5 @@ JSONのみ交換して更新可能。IDは文字列、ゼロを保持するこ�
 メソッド・テンプレート: data/documents.json の id/type/projectId/title/description/version/updated/file/format で資料を管理。projectId が空なら共通。documents/ に公開可能な実ファイルを置く。種類・対象・検索で絞り込み、プロジェクト詳細からもアクセス可能。MD/CSVの架空サンプルを収録。PDF/DOCX/XLSX等もカタログに追加可能。機密資料・記入済み文書は公開しない。
 
 入口の簡易ロック（公開デモ専用）：共通の仮パスワードをHTML内で照合し、sessionStorage にタブ内の通過状態のみ保持。ログアウトで解除。パスワードはソースから確認可能で、HTML/JSON/資料への直リンクは保護されない。個人別認証・アクセス権限は未実装。実データを置かないこと。
+
+一括バックアップ: items/schedule/audit を version 1 の JSON に保存・復元。復元前に全データの整合性を確認。更新履歴は最新200件、時刻は端末時計（UTC）、更新者は自己申告。実データ禁止。認証付き共有ストレージ、自動同期、本人確認・権限制御は未実装。
