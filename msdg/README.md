@@ -1,4 +1,4 @@
-# MSDG 0.8 — 公開サンプル
+# MSDG 0.9 — 公開サンプル
 独立入口: /ST-SandAl.github.io/msdg/ 。既存ポータルとはリンクしない。
 - index.html: 画面・CSS・表示ロジック（静的）。
 - data/projects.json: 2桁の文字列ID、name、category（basic / genome / microbe）。分類は番号と独立。
@@ -20,3 +20,5 @@ JSONのみ交換して更新可能。IDは文字列、ゼロを保持するこ�
 勤務予定の日・週表示から itemId に対応する研究項目へ移動できる。週は矢印または項目番号を選択し、詳細では対象行を強調。戻る操作で勤務画面の表示期間・メンバー・日付を保持。項目未指定の予定はリンクなし。
 
 登録・変更タブ: 勤務予定・研究項目の追加、編集、削除。担当者の preferredCategory で候補を優先表示（全分野を選択可能、all は全件番号順）。更新はメモリ内のみ、JSON書き出し・取り込み。実データは禁止。項目番号は既存編集時固定。紐付く勤務予定がある項目の削除は拒否。ブラウザ再読み込みで一時変更は消える。
+
+メソッド・テンプレート: data/documents.json の id/type/projectId/title/description/version/updated/file/format で資料を管理。projectId が空なら共通。documents/ に公開可能な実ファイルを置く。種類・対象・検索で絞り込み、プロジェクト詳細からもアクセス可能。MD/CSVの架空サンプルを収録。PDF/DOCX/XLSX等もカタログに追加可能。機密資料・記入済み文書は公開しない。
