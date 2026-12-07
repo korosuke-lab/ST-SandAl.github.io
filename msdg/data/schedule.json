@@ -61,5 +61,23 @@
     "itemId": "01-03",
     "content": "状況整理",
     "place": "作業室"
+  },
+  {
+    "memberId": "m04",
+    "date": "2026-12-07",
+    "start": "09:30",
+    "end": "11:00",
+    "itemId": "",
+    "content": "サンプル予定",
+    "place": "会議室 A"
+  },
+  {
+    "memberId": "m04",
+    "date": "2026-12-10",
+    "start": "14:00",
+    "end": "15:00",
+    "itemId": "02-03",
+    "content": "進捗確認",
+    "place": "会議室 B"
   }
 ]
