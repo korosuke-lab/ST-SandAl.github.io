@@ -1,4 +1,4 @@
-# MSDG 0.6 — 公開サンプル
+# MSDG 0.7 — 公開サンプル
 独立入口: /ST-SandAl.github.io/msdg/ 。既存ポータルとはリンクしない。
 - index.html: 画面・CSS・表示ロジック（静的）。
 - data/projects.json: 2桁の文字列ID、name、category（basic / genome / microbe）。分類は番号と独立。
@@ -16,3 +16,5 @@ JSONのみ交換して更新可能。IDは文字列、ゼロを保持するこ�
 プロジェクト一覧は基礎研究1件、ゲノム編集7件、微生物制御3件の架空例。01・02のみ項目サンプルあり。項目がないプロジェクトは0%ではなく進捗未登録と表示。
 
 プロジェクト詳細: title（正式課題名）、fundingType、grantId、startDate、endDate、leader、researchMembers（name/role の配列）、officialUrl（HTTPS）。研究組織は日勤メンバーとは独立。空欄は未登録と表示。01・02に架空の基本情報を収録。プロジェクトカードから詳細へ遷移し一覧へ戻れる。
+
+勤務予定の日・週表示から itemId に対応する研究項目へ移動できる。週は矢印または項目番号を選択し、詳細では対象行を強調。戻る操作で勤務画面の表示期間・メンバー・日付を保持。項目未指定の予定はリンクなし。
