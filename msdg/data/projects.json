@@ -1,10 +1,57 @@
 [
   {
     "id": "01",
-    "name": "サンプルプロジェクト A"
+    "name": "サンプル 01",
+    "category": "basic"
   },
   {
     "id": "02",
-    "name": "サンプルプロジェクト B"
+    "name": "サンプル 02",
+    "category": "genome"
+  },
+  {
+    "id": "03",
+    "name": "サンプル 03",
+    "category": "genome"
+  },
+  {
+    "id": "04",
+    "name": "サンプル 04",
+    "category": "genome"
+  },
+  {
+    "id": "05",
+    "name": "サンプル 05",
+    "category": "genome"
+  },
+  {
+    "id": "06",
+    "name": "サンプル 06",
+    "category": "genome"
+  },
+  {
+    "id": "07",
+    "name": "サンプル 07",
+    "category": "genome"
+  },
+  {
+    "id": "08",
+    "name": "サンプル 08",
+    "category": "genome"
+  },
+  {
+    "id": "09",
+    "name": "サンプル 09",
+    "category": "microbe"
+  },
+  {
+    "id": "10",
+    "name": "サンプル 10",
+    "category": "microbe"
+  },
+  {
+    "id": "11",
+    "name": "サンプル 11",
+    "category": "microbe"
   }
 ]
