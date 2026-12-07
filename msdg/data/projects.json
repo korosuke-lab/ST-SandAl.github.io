@@ -1,44 +1,39 @@
 [
   {
     "id": "01",
-    "name": "サンプル 01",
     "category": "basic",
-    "title": "基礎研究に関する架空の研究課題",
-    "fundingType": "サンプル研究費区分",
-    "grantId": "DEMO-01",
-    "startDate": "2026-04-01",
+    "name": "PODiR・挑戦的研究（開拓）",
+    "title": "PODiRによる半保存的ゲノム変異の横断実証と環境適応原理の解明",
+    "fundingType": "科研費・挑戦的研究（開拓）",
+    "grantId": "26K21899",
+    "startDate": "2026-06-26",
     "endDate": "2029-03-31",
-    "leader": "代表者 A（架空）",
+    "leader": "間世田 英明",
     "researchMembers": [
       {
-        "name": "共同研究者 B（架空）",
+        "name": "松坂 賢",
         "role": "研究分担者"
       }
     ],
-    "officialUrl": ""
+    "officialUrl": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-26K21899/"
   },
   {
     "id": "02",
-    "name": "サンプル 02",
     "category": "genome",
-    "title": "応用研究に関する架空の研究課題",
-    "fundingType": "サンプル共同研究",
+    "name": "橋渡し研究①（仮）",
+    "title": "",
+    "fundingType": "",
     "grantId": "",
     "startDate": "",
     "endDate": "",
-    "leader": "代表者 C（架空）",
-    "researchMembers": [
-      {
-        "name": "共同研究者 D（架空）",
-        "role": "共同研究者"
-      }
-    ],
+    "leader": "",
+    "researchMembers": [],
     "officialUrl": ""
   },
   {
     "id": "03",
-    "name": "サンプル 03",
     "category": "genome",
+    "name": "共同研究①（仮）",
     "title": "",
     "fundingType": "",
     "grantId": "",
@@ -50,21 +45,21 @@
   },
   {
     "id": "04",
-    "name": "サンプル 04",
     "category": "genome",
-    "title": "",
-    "fundingType": "",
+    "name": "つばさplus・松坂PJ",
+    "title": "遺伝性疾患の根本的治療を実現する日本発次世代ゲノム編集技術の開発と実用化",
+    "fundingType": "筑波大学ベンチャー起業支援事業・2026年度",
     "grantId": "",
     "startDate": "",
     "endDate": "",
-    "leader": "",
+    "leader": "松坂 賢",
     "researchMembers": [],
-    "officialUrl": ""
+    "officialUrl": "https://tsubasa.sanrenhonbu.tsukuba.ac.jp/project/overview2026/"
   },
   {
     "id": "05",
-    "name": "サンプル 05",
     "category": "genome",
+    "name": "橋渡し研究②（仮）",
     "title": "",
     "fundingType": "",
     "grantId": "",
@@ -76,8 +71,8 @@
   },
   {
     "id": "06",
-    "name": "サンプル 06",
     "category": "genome",
+    "name": "共同研究②（仮）",
     "title": "",
     "fundingType": "",
     "grantId": "",
@@ -89,8 +84,8 @@
   },
   {
     "id": "07",
-    "name": "サンプル 07",
     "category": "genome",
+    "name": "共同研究③（仮）",
     "title": "",
     "fundingType": "",
     "grantId": "",
@@ -102,8 +97,8 @@
   },
   {
     "id": "08",
-    "name": "サンプル 08",
     "category": "genome",
+    "name": "共同研究④（仮）",
     "title": "",
     "fundingType": "",
     "grantId": "",
@@ -115,41 +110,79 @@
   },
   {
     "id": "09",
-    "name": "サンプル 09",
     "category": "microbe",
-    "title": "",
-    "fundingType": "",
+    "name": "防衛装備庁・感染制御",
+    "title": "抗菌薬耐性菌を含む微生物の革新的電気応答性感染制御技術の開発",
+    "fundingType": "安全保障技術研究推進制度・令和8年度 委託事業タイプA",
     "grantId": "",
     "startDate": "",
     "endDate": "",
-    "leader": "",
+    "leader": "間世田 英明",
     "researchMembers": [],
-    "officialUrl": ""
+    "officialUrl": "https://www.mod.go.jp/atla/funding/kadai/r08kadai_1020.pdf#page=6"
   },
   {
     "id": "10",
-    "name": "サンプル 10",
     "category": "microbe",
-    "title": "",
-    "fundingType": "",
-    "grantId": "",
-    "startDate": "",
-    "endDate": "",
-    "leader": "",
-    "researchMembers": [],
-    "officialUrl": ""
+    "name": "科研費・基盤研究（A）",
+    "title": "生態系の復元力を強化する資源循環型の生態工学システムによる持続型環境修復法の構築",
+    "fundingType": "科研費・基盤研究（A）",
+    "grantId": "25H01204",
+    "startDate": "2025-04-01",
+    "endDate": "2029-03-31",
+    "leader": "清水 和哉",
+    "researchMembers": [
+      {
+        "name": "間世田 英明",
+        "role": "研究分担者"
+      },
+      {
+        "name": "張 振亜",
+        "role": "研究分担者"
+      },
+      {
+        "name": "雷 中方",
+        "role": "研究分担者"
+      },
+      {
+        "name": "井原 一高",
+        "role": "研究分担者"
+      },
+      {
+        "name": "板山 朋聡",
+        "role": "研究分担者"
+      },
+      {
+        "name": "原 田",
+        "role": "研究分担者"
+      }
+    ],
+    "officialUrl": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25H01204/"
   },
   {
     "id": "11",
-    "name": "サンプル 11",
     "category": "microbe",
-    "title": "",
-    "fundingType": "",
-    "grantId": "",
-    "startDate": "",
-    "endDate": "",
-    "leader": "",
-    "researchMembers": [],
-    "officialUrl": ""
+    "name": "科研費・基盤研究（B）",
+    "title": "磁気力制御嫌気性リアクタによる抗生物質耐性リスクの制御：家畜糞尿資源の持続的循環",
+    "fundingType": "科研費・基盤研究（B）",
+    "grantId": "25K02129",
+    "startDate": "2025-04-01",
+    "endDate": "2028-03-31",
+    "leader": "井原 一高",
+    "researchMembers": [
+      {
+        "name": "吉田 弦",
+        "role": "研究分担者"
+      },
+      {
+        "name": "清水 和哉",
+        "role": "研究分担者"
+      },
+      {
+        "name": "間世田 英明",
+        "role": "研究分担者"
+      }
+    ],
+    "officialUrl": "https://kaken.nii.ac.jp/ja/grant/KAKENHI-PROJECT-25K02129/"
   }
 ]
