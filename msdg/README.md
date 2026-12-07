@@ -1,7 +1,7 @@
-# MSDG 0.4 — 公開サンプル
+# MSDG 0.5 — 公開サンプル
 独立入口: /ST-SandAl.github.io/msdg/ 。既存ポータルとはリンクしない。
 - index.html: 画面・CSS・表示ロジック（静的）。
-- data/projects.json: 2桁の文字列ID、name。
+- data/projects.json: 2桁の文字列ID、name、category（basic / genome / microbe）。分類は番号と独立。
 - data/items.json: 01-02形式の文字列ID、name、memberId、progress (0–100)、due (YYYY-MM-DD)。状態は進捗から自動算出。全体は単純平均、表示は小数1桁まで。次の締切は未完了の最も近い将来・当日、なければ直近の超過。超過件数も表示。
 - data/members.json: id、name。
 - data/schedule.json: memberId、date、start、end、itemId、content、place。JST、同日内、開始＜終了、項目に紐付かない場合は itemId を空文字に。
@@ -12,3 +12,5 @@ JSONのみ交換して更新可能。IDは文字列、ゼロを保持するこ�
 勤務予定は全員表示が初期設定。漢字1文字の識別名を使用。日表示はメンバー別カード、週表示は日付ごとにメンバーの時間軸（9〜18時）を表示、月表示は日ごとにメンバー別時間帯。個人表示も維持。サンプル予定は架空。
 
 週表示の各矢印に開始・終了時刻（HH:MM–HH:MM）を表示。短時間の予定でも文字を矢印幅で切らない。
+
+プロジェクト一覧は基礎研究1件、ゲノム編集7件、微生物制御3件の架空例。01・02のみ項目サンプルあり。項目がないプロジェクトは0%ではなく進捗未登録と表示。
