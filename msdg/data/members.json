@@ -1,18 +1,22 @@
 [
   {
     "id": "m01",
-    "name": "川"
+    "name": "川",
+    "preferredCategory": "genome"
   },
   {
     "id": "m02",
-    "name": "青"
+    "name": "青",
+    "preferredCategory": "genome"
   },
   {
     "id": "m03",
-    "name": "荒"
+    "name": "荒",
+    "preferredCategory": "genome"
   },
   {
     "id": "m04",
-    "name": "間"
+    "name": "間",
+    "preferredCategory": "all"
   }
 ]
