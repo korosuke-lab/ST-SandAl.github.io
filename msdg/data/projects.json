@@ -2,56 +2,154 @@
   {
     "id": "01",
     "name": "サンプル 01",
-    "category": "basic"
+    "category": "basic",
+    "title": "基礎研究に関する架空の研究課題",
+    "fundingType": "サンプル研究費区分",
+    "grantId": "DEMO-01",
+    "startDate": "2026-04-01",
+    "endDate": "2029-03-31",
+    "leader": "代表者 A（架空）",
+    "researchMembers": [
+      {
+        "name": "共同研究者 B（架空）",
+        "role": "研究分担者"
+      }
+    ],
+    "officialUrl": ""
   },
   {
     "id": "02",
     "name": "サンプル 02",
-    "category": "genome"
+    "category": "genome",
+    "title": "応用研究に関する架空の研究課題",
+    "fundingType": "サンプル共同研究",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "代表者 C（架空）",
+    "researchMembers": [
+      {
+        "name": "共同研究者 D（架空）",
+        "role": "共同研究者"
+      }
+    ],
+    "officialUrl": ""
   },
   {
     "id": "03",
     "name": "サンプル 03",
-    "category": "genome"
+    "category": "genome",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   },
   {
     "id": "04",
     "name": "サンプル 04",
-    "category": "genome"
+    "category": "genome",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   },
   {
     "id": "05",
     "name": "サンプル 05",
-    "category": "genome"
+    "category": "genome",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   },
   {
     "id": "06",
     "name": "サンプル 06",
-    "category": "genome"
+    "category": "genome",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   },
   {
     "id": "07",
     "name": "サンプル 07",
-    "category": "genome"
+    "category": "genome",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   },
   {
     "id": "08",
     "name": "サンプル 08",
-    "category": "genome"
+    "category": "genome",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   },
   {
     "id": "09",
     "name": "サンプル 09",
-    "category": "microbe"
+    "category": "microbe",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   },
   {
     "id": "10",
     "name": "サンプル 10",
-    "category": "microbe"
+    "category": "microbe",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   },
   {
     "id": "11",
     "name": "サンプル 11",
-    "category": "microbe"
+    "category": "microbe",
+    "title": "",
+    "fundingType": "",
+    "grantId": "",
+    "startDate": "",
+    "endDate": "",
+    "leader": "",
+    "researchMembers": [],
+    "officialUrl": ""
   }
 ]
